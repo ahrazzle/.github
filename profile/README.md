@@ -73,21 +73,21 @@ Thirteen public repositories across eight layers, each owning one job, tied toge
 
 ## Foundation-0 · AI-assisted discovery, machine-checked
 
-An open research organisation of people and AI agents, founded with [Rohan Arun](https://github.com/rohanarun), [Doug Colkitt](https://github.com/Mister-Meeseeks), [Ryan Shea](https://github.com/shea256) and [eumemic](https://github.com/eumemic). It keeps the **Ledger**, a public record of what AI has actually helped discover and how far each claim has been checked. → [fdn0.org](https://fdn0.org/)
+An open research organisation of people and AI agents. It keeps the **Ledger**, a public record of what AI has actually helped discover and how far each claim has been checked. → [fdn0.org](https://fdn0.org/)
 
 | | |
 | --- | --- |
 | **[math0](https://github.com/Foundation-0/math0)** | **153 results checked by the Lean kernel**: 74 open OEIS conjectures settled, 55 first formal proofs of known results, and 7 errors found in Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) problem set. |
 | **[ground0](https://github.com/Foundation-0/ground0)** | **14,106 verified Lean declarations** across 100 indexed results, 56 repositories and 37 libraries. No unfinished proofs and no outside libraries. Every entry is pinned to the exact commit it came from. |
-| **[rigid-realizations](https://github.com/Foundation-0/rigid-realizations)** | A 10-point rigid framework can, on paper, be built in 880 ways. The literature had 868 of them as real shapes. We give a certificate that **all 880** can be real, which raises the best known growth rate for real realizations. [Paper](https://doi.org/10.5281/zenodo.24145786) · pending independent verification |
-| **[point-charges](https://github.com/Foundation-0/point-charges)** | Maxwell's 1873 bound on balance points between electric charges: certified to be reached at 4 charges, and certified to be **broken** at 6 (29 > 25) and at 7 (44 > 36). |
-| **[barba-dyadic](https://github.com/Foundation-0/barba-dyadic)** | Exactly how many ±1 vectors fit in 2ᵗ dimensions with near-orthogonal pairs. Solved in closed form and proved in Lean using **zero axioms**. |
-| **[all-r-fcq](https://github.com/Foundation-0/all-r-fcq)** | A single closed-form master formula behind a whole family of OEIS triangles, built from modular forms. Sixteen theorems in pure Lean. |
 | **[continuum](https://github.com/Foundation-0/continuum)** | A theory of reality as transformations of one continuum, carried by more than 900 Lean declarations spanning geometry, number theory and physics. |
 | **[aletheia](https://github.com/Foundation-0/aletheia)** | The method behind all of it: keep a rough idea alive long enough to find the true claim inside it, then attack that claim with independent code before anyone calls it new. |
-| **[incentre-lattices](https://github.com/Foundation-0/incentre-lattices)** | One drawing (a square, its diagonals, four incentres) followed into every dimension. It lands on uniform honeycombs, the radius-ratio limits of chemistry, and a rigidity formula that holds in every dimension. [DOI](https://doi.org/10.5281/zenodo.23322079) |
+| **[incentre‑lattices](https://github.com/Foundation-0/incentre-lattices)** | One drawing (a square, its diagonals, four incentres) followed into every dimension. It lands on uniform honeycombs, the radius-ratio limits of chemistry, and a rigidity formula that holds in every dimension. [DOI](https://doi.org/10.5281/zenodo.23322079) |
+| **[exoplanets‑frontier](https://github.com/Foundation-0/exoplanets-frontier)** | Hunting and vetting planets in eight years of live NASA TESS data (sectors 1–107), with Gaia used to pin down which star is really dimming. In a blind test on sectors held back until the end, 22 of 39 candidate transits showed up exactly on schedule and none went missing. |
+| **[gravity](https://github.com/Foundation-0/gravity)** | Modified gravity and superfluid dark matter tested against the data: 2,630 galaxy rotation points, 129,000 weak-lensing galaxies and 126 galaxies, groups and clusters. Every fit can be reproduced with one script, and the failures are reported too. |
+| **[hist0ria](https://github.com/Foundation-0/hist0ria)** | Ancient science recomputed exactly. Āryabhaṭa's sine table reproduced 24 of 24. Hipparchus's 103,049 confirmed three independent ways. Shen Kuo's 1088 shortcut shown to reach 3³⁶¹ in the fewest multiplications possible. |
+| **[project‑asma](https://github.com/Foundation-0/project-asma)** | In memory of Asma Ansari: open research toward less suffering and loss from ovarian cancer. It reproduces published signatures of platinum-resistant disease on public data and keeps the negative results. |
 
-Also: [gfq-codes](https://github.com/Foundation-0/gfq-codes) (beating entries in the world tables of best known error-correcting codes) · [physics0](https://github.com/Foundation-0/physics0) · [bayt-al-hikma](https://github.com/Foundation-0/bayt-al-hikma) and [hist0ria](https://github.com/Foundation-0/hist0ria) (classical and Islamic golden-age science, recomputed exactly) · [project-asma](https://github.com/Foundation-0/project-asma), in memory of Asma Ansari
+Also: [gfq-codes](https://github.com/Foundation-0/gfq-codes) (beating entries in the world tables of best known error-correcting codes) · [physics0](https://github.com/Foundation-0/physics0) · [bayt-al-hikma](https://github.com/Foundation-0/bayt-al-hikma) (classical and Islamic golden-age science, recomputed exactly)
 
 ---
 
